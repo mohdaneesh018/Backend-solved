@@ -101,7 +101,7 @@ app.get("/profile", auth, async (req, res) => {
     const user = await User.findById(req.user.id).select("-password");
 
     res.status(200).json({
-        message: "Welcome to Profile",
+        message: "Welcome to the Profile",
         user
     });
 });
